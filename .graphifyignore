@@ -1,0 +1,5 @@
+# Keep the knowledge graph on the RAG project itself
+research/
+ai-engineer-path/
+data/cs-corpus/docs/
+data/cs-corpus/raw/

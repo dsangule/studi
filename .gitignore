@@ -1,0 +1,6 @@
+# CS corpus: large generated data, rebuild with data/cs-corpus/tools/build_corpus.py
+data/cs-corpus/docs/
+data/cs-corpus/raw/
+
+# graphify output (rebuild with /graphify . or graphify update .)
+graphify-out/
