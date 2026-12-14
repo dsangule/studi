@@ -1,3 +1,15 @@
+# Secrets
+.env
+
+# Python / uv / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
 # CS corpus: large generated data, rebuild with data/cs-corpus/tools/build_corpus.py
 data/cs-corpus/docs/
 data/cs-corpus/raw/
