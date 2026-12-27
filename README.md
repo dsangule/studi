@@ -1,5 +1,7 @@
 # Studi
 
+[![ci](https://github.com/dsangule/studi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dsangule/studi/actions/workflows/ci.yml)
+
 Studi is a grounded computer-science question-answering system. Ask a CS question and it should answer with section-level citations from openly licensed textbooks and docs, or refuse when the sources don't cover it. A hand-labelled eval set and measured experiments (chunking, hybrid retrieval, reranking, refusal gating) are the point of the project.
 
 > **Status: early.** The corpus and the design are done. The retrieval, answering, eval and web app are **planned, not built**.
